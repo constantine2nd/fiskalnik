@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Fiskalnik",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Adds Serbian fiscal receipts (suf.purs.gov.rs) to Google Calendar — from the receipt page or by scanning its QR code.",
   "icons": {
     "16": "icons/icon16.png",
