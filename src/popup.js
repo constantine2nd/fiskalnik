@@ -9,6 +9,9 @@ const IN_TAB = new URLSearchParams(location.search).has('tab');
 const MOBILE = /Android/i.test(navigator.userAgent);
 const RECEIPT_HOST = 'suf.purs.gov.rs';
 
+// Mac, iPhone and iPad (Safari, and Chrome or Firefox on a Mac): paste is ⌘V, not Ctrl+V.
+if (/Macintosh|iPhone|iPad/.test(navigator.userAgent)) document.getElementById('paste-key').textContent = '⌘';
+
 const $ = id => document.getElementById(id);
 const statusEl = $('status');
 
